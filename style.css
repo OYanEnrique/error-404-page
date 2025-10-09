@@ -1,0 +1,38 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Tilt+Warp&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    background-color: #4d0099;
+
+}
+
+main button{
+    background-color: #f0f0f0;
+    color: #4d0099;
+    border: 2px solid #f0f0f0;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 32px;
+    font-weight: bold;
+}
+
+main button:hover{
+    background-color: #4d0099;
+    color: #f0f0f0;
+    border: 2px solid #f0f0f0;
+    transition: 0.3s
+}
+main h1{
+    font-size:64px;
+    color: #f0f0f0;
+    font-family: "Roboto";
+    
+}
+main p{
+    font-size:24px;
+    color: #f0f0f0;
+    margin-bottom: 20px;
+    font-family: "Roboto";
+}
