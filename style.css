@@ -53,6 +53,9 @@ main button:hover#contato{
     color: #d62e69;
     border: 2px solid #f0f0f0;
     transition: 0.3s;
+    border-radius: 16px;
+
+
 }
 
 main button:hover{
@@ -60,7 +63,8 @@ main button:hover{
     color: #f0f0f0;
     border: 2px solid #f0f0f0;
     transition: 0.3s;
-    font-weight: bold;
+    border-radius: 16px;
+
 }
 main h1{
     font-size:128px;
@@ -78,4 +82,9 @@ main p{
     line-height: 1;
     margin-bottom: 24px;
     
+}
+main{
+    border: 8px solid #f0f0f0;
+    border-radius: 32px;
+    margin: 16px;
 }
