@@ -3,36 +3,79 @@
 *{
     margin: 0px;
     padding: 0px;
-    background-color: #4d0099;
+    background-color: #d62e69;
+
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+    gap: 0px;
+
+}
+
+.botoes{
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
 
 }
 
 main button{
     background-color: #f0f0f0;
-    color: #4d0099;
+    color: #d62e69;
     border: 2px solid #f0f0f0;
     padding: 10px 20px;
     font-size: 16px;
     cursor: pointer;
     border-radius: 32px;
     font-weight: bold;
+
+}
+
+main button#contato{
+    background-color: #d62e69;
+    color: #f0f0f0;
+    border: 2px solid #f0f0f0;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 32px;
+    font-weight: bold;
+
+}
+main button:hover#contato{
+    background-color: #f0f0f0;
+    color: #d62e69;
+    border: 2px solid #f0f0f0;
+    transition: 0.3s;
 }
 
 main button:hover{
-    background-color: #4d0099;
+    background-color: #d62e69;
     color: #f0f0f0;
     border: 2px solid #f0f0f0;
-    transition: 0.3s
+    transition: 0.3s;
+    font-weight: bold;
 }
 main h1{
-    font-size:64px;
+    font-size:128px;
     color: #f0f0f0;
-    font-family: "Roboto";
+    font-family: "Tilt Warp";
+    letter-spacing: 8px;
+    line-height: 1;
+    margin-bottom: 4px;
     
 }
 main p{
-    font-size:24px;
+    font-size:32px;
     color: #f0f0f0;
-    margin-bottom: 20px;
-    font-family: "Roboto";
+    font-family: "Tilt Warp";
+    line-height: 1;
+    margin-bottom: 24px;
+    
 }
