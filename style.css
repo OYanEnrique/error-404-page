@@ -88,3 +88,27 @@ main{
     border-radius: 32px;
     margin: 16px;
 }
+
+footer p a{
+    color: white;
+    text-decoration: none;
+    font-family: "Tilt Warp";
+}
+footer p{
+    font-size: 14px;
+    color: #f0f0f0;
+    font-family: "Tilt Warp";
+    text-align: center;
+    margin-top: 0px;
+    margin-bottom: 16px;
+
+}
+
+footer p a:hover{
+    transition: 0.3s;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    padding-left: 8px;
+    padding-right: 8px;
+    color:#d62e69;
+}
